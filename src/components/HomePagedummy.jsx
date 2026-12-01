@@ -131,11 +131,12 @@ const handlePageNavigation = (route) => {
     Projects, Exhibitions &amp; Collaborations
   </span>
 </button>
-      <SEO 
-        title="ANM 2027 | 27th International Conference on Advanced Nanomaterials" 
-        description="International conferences on: •Advanced Nanomaterials •Hydrogen Energy •Advanced Graphene Materials •Advanced Magnetic and Spintronics Materials •University of Aveiro, Portugal."
-        keywords="ANM 2027, Advanced Nanomaterials Conference, Hydrogen Energy Portugal, Graphene Research 2027, Spintronics Materials"
+      <SEO
+        title="ANM 2027 | 27th Advanced Nanomaterials Conference"
+        description="International conferences on Advanced Nanomaterials, Hydrogen Energy, Advanced Graphene Materials, Advanced Magnetic and Spintronics Materials at the University of Aveiro, Portugal."
+        keywords="ANM 2027, 27th Advanced Nanomaterials Conference, Nanomaterials Conference Portugal, Hydrogen Energy, Graphene Research"
         path="/"
+        appendSiteName={false}
       />
 
       {/* ================= HERO SECTION ================= */}

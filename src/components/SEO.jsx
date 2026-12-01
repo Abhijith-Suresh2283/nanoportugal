@@ -1,9 +1,18 @@
 
 import { Helmet } from 'react-helmet-async';
 
-const SEO = ({ title, description, keywords, path = "" }) => {
+const SEO = ({
+  title,
+  description,
+  keywords,
+  path = "",
+  appendSiteName = true
+}) => {
   const siteName = "Nano Portugal (ANM 2027)";
-  const fullTitle = `${title} | ${siteName}`;
+
+  const fullTitle = appendSiteName
+    ? `${title} | ${siteName}`
+    : title;
 
   const baseUrl = "https://nanoportugal.com";
   const normalizedPath = path
