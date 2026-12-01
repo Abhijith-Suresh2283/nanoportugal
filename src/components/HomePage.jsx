@@ -30,7 +30,7 @@ const handlePageNavigation = (route) => {
   </div>
 </button>
       <SEO 
-        title="ANM 2027 | International Conference on Advanced Nanomaterials" 
+        title="ANM 2027 | 27th International Conference on Advanced Nanomaterials" 
         description="International conferences on: •Advanced Nanomaterials •Hydrogen Energy •Advanced Graphene Materials •Advanced Magnetic and Spintronics Materials •University of Aveiro, Portugal."
         keywords="ANM 2027, Advanced Nanomaterials Conference, Hydrogen Energy Portugal, Graphene Research 2026, Spintronics Materials"
         path="/"
