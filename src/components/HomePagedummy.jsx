@@ -235,7 +235,7 @@ const handlePageNavigation = (route) => {
 
             {/* Register Now */}
             <a
-              href="/registration"
+              href="https://www.congressospco.abreu.pt/ANM2027-42562.aspx"
               target="_blank"
               rel="noopener noreferrer"
               className="group px-10 py-4 bg-gradient-to-r from-violet-500 to-purple-600 text-white text-sm font-medium tracking-widest uppercase hover:shadow-2xl hover:shadow-violet-500/50 transition-all duration-300 rounded-full hover:scale-105"
