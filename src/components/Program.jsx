@@ -50,7 +50,7 @@ export default function Program() {
             </p>
 
             
-            <p className="text-sm font-light text-gray-500 max-w-xl mx-auto leading-relaxed">
+            <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify-center">
               Previous Year Programme : <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
                 className="text-red-600 font-semibold hover:underline break-words">
                 ANM2026
