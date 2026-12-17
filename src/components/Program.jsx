@@ -19,8 +19,11 @@ export default function Program() {
         <div className="max-w-5xl mx-auto text-center relative z-20">
           
           {/* Informational Text */}
-          <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify">
+          {/* <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify">
             The ANM2027 conference programme will be available approximately one month prior to the conference. In the meantime, please refer to the ANM2026 conference programme below for an overview of the conference format and schedule.
+          </p> */}
+          <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify">
+            The ANM2027 conference programme is now available. Please refer to the published programme below for an overview of the conference format and schedule.
           </p>
         </div>
       </section>
@@ -39,17 +42,27 @@ export default function Program() {
           <div className="px-8 pt-6 pb-10 sm:px-16 sm:pt-8 sm:pb-14 text-center space-y-6">
 
             {/* CTA Button */}
-            <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
+            <a href="/ANM2027-Programme at a glance.pdf" target="_blank"
               className="inline-flex items-center gap-3 px-12 py-5 bg-gradient-to-r from-violet-600 to-purple-600 text-white text-sm font-medium tracking-widest uppercase hover:shadow-lg hover:shadow-violet-300/50 transition-all duration-300 rounded-full hover:scale-105 group"
             >
-               View Full Programme ANM2026
+               View Full Programme ANM2027
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
 
             <p className="text-sm font-light text-gray-500 max-w-xl mx-auto leading-relaxed">
-              Access the detailed program for ANM2026 including keynote sessions, technical presentations, poster sessions, and social events
+              Access the detailed program for ANM2027 including keynote sessions, technical presentations, poster sessions, and social events
+            </p>
+            {/* <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
+             className="text-red-600 font-semibold hover:underline break-words">
+              Previous Year Programme Details
+            </a> */}
+            <p className="text-sm font-light text-gray-500 max-w-xl mx-auto leading-relaxed">
+              Previous Year Programme : <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
+             className="text-red-600 font-semibold hover:underline break-words">
+              ANM2026
+            </a>
             </p>
 
           </div>
