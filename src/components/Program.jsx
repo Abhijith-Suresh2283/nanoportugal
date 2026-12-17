@@ -1,31 +1,23 @@
+
 import SEO from "./SEO";
+
 export default function Program() {
   return (
     <div className="bg-gradient-to-br from-[#f7e3ff] via-[#fef3ff] to-[#f0e7ff] min-h-screen text-gray-900 overflow-x-hidden">
 
       {/* ================= PAGE HEADER ================= */}
-      <section className="relative pt-8 sm:pt-12 pb-8 px-4 sm:px-6">
+      <section className="relative pt-8 sm:pt-12 pb-2 px-4 sm:px-6">
         <SEO 
-        title="Conference Program & Schedule" 
-        description="Explore the ANM 2027 conference schedule. Featuring keynote speakers, technical sessions on graphene and energy materials, and networking events in Aveiro, Portugal."
-        keywords="ANM 2027 program, conference schedule nanotechnology, technical sessions energy materials, graphene research presentations, Aveiro science events"
-        path="/program"
-      />
+          title="Conference Program & Schedule" 
+          description="Explore the ANM 2027 conference schedule. Featuring keynote speakers, technical sessions on graphene and energy materials, and networking events in Aveiro, Portugal."
+          keywords="ANM 2027 program, conference schedule nanotechnology, technical sessions energy materials, graphene research presentations, Aveiro science events"
+          path="/program"
+        />
         
         {/* Decorative Background Elements */}
         <div className="absolute top-0 right-1/4 w-96 h-96 bg-violet-200/20 rounded-full blur-3xl" />
         <div className="absolute bottom-0 left-1/4 w-96 h-96 bg-purple-200/20 rounded-full blur-3xl" />
         
-        <div className="max-w-5xl mx-auto text-center relative z-20">
-          
-          {/* Informational Text */}
-          {/* <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify">
-            The ANM2027 conference programme will be available approximately one month prior to the conference. In the meantime, please refer to the ANM2026 conference programme below for an overview of the conference format and schedule.
-          </p> */}
-          <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify">
-            The ANM2027 conference programme is now available. Please refer to the published programme below for an overview of the conference format and schedule.
-          </p>
-        </div>
       </section>
 
       {/* ================= MAIN CONTENT ================= */}
@@ -45,24 +37,24 @@ export default function Program() {
             <a href="/ANM2027-Programme at a glance.pdf" target="_blank"
               className="inline-flex items-center gap-3 px-12 py-5 bg-gradient-to-r from-violet-600 to-purple-600 text-white text-sm font-medium tracking-widest uppercase hover:shadow-lg hover:shadow-violet-300/50 transition-all duration-300 rounded-full hover:scale-105 group"
             >
-               View Full Programme ANM2027
+              ANM2027 Programme At A Glance
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform duration-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </a>
 
-            <p className="text-sm font-light text-gray-500 max-w-xl mx-auto leading-relaxed">
-              Access the detailed program for ANM2027 including keynote sessions, technical presentations, poster sessions, and social events
+
+            {/* Presentation Schedule Announcement */}
+            <p className="text-base sm:text-lg font-light text-gray-700 leading-relaxed max-w-3xl mx-auto text-justify-center">
+              The ANM2027 presentation schedule will be announced one month before the conference.
             </p>
-            {/* <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
-             className="text-red-600 font-semibold hover:underline break-words">
-              Previous Year Programme Details
-            </a> */}
+
+            
             <p className="text-sm font-light text-gray-500 max-w-xl mx-auto leading-relaxed">
               Previous Year Programme : <a href="https://drive.google.com/drive/folders/1t_1mOkkqswrKInHaoy7kdfR_XIXWm3mf?usp=drive_link" target="_blank"
-             className="text-red-600 font-semibold hover:underline break-words">
-              ANM2026
-            </a>
+                className="text-red-600 font-semibold hover:underline break-words">
+                ANM2026
+              </a>
             </p>
 
           </div>
@@ -178,8 +170,5 @@ export default function Program() {
       </footer>
 
     </div>
-
-    
   );
-  
 }
